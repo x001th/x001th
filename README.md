@@ -35,14 +35,12 @@ I enjoy exploring how systems work, identifying security weaknesses, and buildin
 
 - **Programming:** Python, automation, scripting.
 - **Cybersecurity:** Ethical hacking, penetration testing, vulnerability assessment.
-- **Web Security:** Understanding common web vulnerabilities and security testing.
+- **Web Security:** Web application security testing.
 - **Systems:** Linux fundamentals and networking concepts.
 
 ### `> TECH STACK`
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,linux,bash,git,github,vscode](https://skillicons.dev/icons?i=python,linux,bash,git,github,vscode)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=python,linux,bash,git,github,vscode](https://skillicons.dev/icons?i=python,linux,bash,git,github,vscode)" /> \</p>
 
 ### `> MY PROJECTS`
 
