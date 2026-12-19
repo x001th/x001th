@@ -6,9 +6,11 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=79C0FF&center=true&vCenter=true&width=600&lines=Hello%2C+World!;Building+with+Python;Exploring+Cybersecurity;Learn.+Build.+Secure" />
 
-<img src="https://img.shields.io/badge/Python-Developer-1F6FEB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Penetration_Testing-Intermediate-8957E5?style=for-the-badge&logo=kalilinux&logoColor=white" />
-<img src="https://img.shields.io/badge/Cybersecurity-Explorer-30363D?style=for-the-badge&logo=hackthebox&logoColor=white" />
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-Developer-1F6FEB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Penetration_Testing-Intermediate-8957E5?style=for-the-badge&logo=kalilinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cybersecurity-Explorer-30363D?style=for-the-badge&logo=hackthebox&logoColor=white" />
+</p>
 
 </div>
 
@@ -44,9 +46,7 @@ class Developer:
 ## `03 / TECH STACK`
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,linux,bash,git,github,vscode&theme=dark" />
-
+  <img src="https://skillicons.dev/icons?i=python,linux,bash,git,github,vscode&theme=dark" />
 </div>
 
 ## `04 / FEATURED PROJECTS`
@@ -110,7 +110,7 @@ I believe in ethical hacking, responsible disclosure, and testing only systems I
 ### CONNECT WITH ME
 
 <a href="https://github.com/x001th">
-<img src="https://img.shields.io/badge/GitHub-x001th-21262d?style=for-the-badge&logo=github&logoColor=79C0FF" />
+  <img src="https://img.shields.io/badge/GitHub-x001th-21262d?style=for-the-badge&logo=github&logoColor=79C0FF" />
 </a>
 
 <br/><br/>
