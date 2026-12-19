@@ -5,45 +5,68 @@ $ whoami
 x001th
 
 $ role
-Python Developer in Progress
+Python Developer | Penetration Tester
 
-$ status
-Learning • Building • Improving
+$ level
+Intermediate
+
+$ focus
+Cybersecurity • Ethical Hacking • Python
 ```
 
-![Python](https://img.shields.io/badge/Python-Beginner-00ff41?style=for-the-badge&logo=python&logoColor=black)
-![GitHub](https://img.shields.io/badge/GitHub-Active-00ff41?style=for-the-badge&logo=github&logoColor=black)
-![Status](https://img.shields.io/badge/Status-Learning-00ff41?style=for-the-badge)
+\<p align="center">   \<img src="[https://img.shields.io/badge/Python-Developer-00ff41?style=for-the-badge&logo=python&logoColor=black](https://img.shields.io/badge/Python-Developer-00ff41?style=for-the-badge\&logo=python\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Penetration_Testing-Intermediate-00ff41?style=for-the-badge&logo=kalilinux&logoColor=black](https://img.shields.io/badge/Penetration_Testing-Intermediate-00ff41?style=for-the-badge\&logo=kalilinux\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Cybersecurity-Ethical_Hacking-00ff41?style=for-the-badge](https://img.shields.io/badge/Cybersecurity-Ethical_Hacking-00ff41?style=for-the-badge)" /> \</p>
 
 ---
 
 ### `> ABOUT ME`
 
-- 🐍 Learning Python and software development.
-- 💻 Building projects to improve my skills.
-- 🎯 Focused on problem-solving and clean code.
-- 🚀 Improving one project at a time.
+I'm a Python developer with an intermediate level in penetration testing and a strong interest in cybersecurity.
+
+I enjoy exploring how systems work, identifying security weaknesses, and building tools that help improve security.
+
+- 🐍 Python development and scripting.
+- 🔐 Intermediate-level penetration testing.
+- 🌐 Web application security testing.
+- 🛡️ Vulnerability discovery and analysis.
+- 💻 Building cybersecurity-related projects.
+- 🎯 Always learning and improving my technical skills.
+
+### `> SKILLS & INTERESTS`
+
+- **Programming:** Python, automation, scripting.
+- **Cybersecurity:** Ethical hacking, penetration testing, vulnerability assessment.
+- **Web Security:** Understanding common web vulnerabilities and security testing.
+- **Systems:** Linux fundamentals and networking concepts.
 
 ### `> TECH STACK`
 
-![My Skills](https://skillicons.dev/icons?i=python,git,github,vscode)
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,linux,bash,git,github,vscode](https://skillicons.dev/icons?i=python,linux,bash,git,github,vscode)" />
+\</p>
 
 ### `> MY PROJECTS`
 
-🔐 **[Python Login System](https://github.com/x001th/python-login-system)**
-🔐 **[webguard-advanced]((https://github.com/x001th/webguard-advanced))**
+🔐 [**Python Login System**](https://github.com/x001th/python-login-system)
 
-A command-line login and registration system built with Python.
+A Python-based command-line authentication system.
+
+🛡️ [**WebGuard Advanced**](https://github.com/x001th/webguard-advanced)
+
+A cybersecurity-focused project.
 
 ### `> CURRENT MISSION`
 
 ```python
 while True:
     learn()
-    build()
+    build_tools()
+    test_security()
     improve()
-    repeat()
 ```
+
+### `> ETHICAL PRINCIPLES`
+
+I believe in responsible disclosure and conducting security testing only on systems I own or have explicit permission to test.
 
 ### `> CONNECT`
 
@@ -51,4 +74,6 @@ while True:
 
 ---
 
-*The best way to learn is to build.*
+\<p align="center">
+&#x20; \<i>"Think like an attacker. Build like a developer. Defend like a professional."\</i>
+\</p>
