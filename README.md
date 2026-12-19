@@ -1,77 +1,122 @@
-# `>_ HELLO, WORLD!`
+ <div align="center">
 
-```bash
-$ whoami
-x001th
+# `x001th`
 
-$ role
-Python Developer | Penetration Tester
+### ⚡ PYTHON DEVELOPER | CYBERSECURITY ENTHUSIAST
 
-$ level
-Intermediate
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Hello%2C+World!;Building+with+Python;Exploring+Cybersecurity;Learning.+Building.+Improving." alt="Typing SVG" />
 
-$ focus
-Cybersecurity • Ethical Hacking • Python
-```
+<img src="https://img.shields.io/badge/Python-Developer-00ff41?style=for-the-badge&logo=python&logoColor=black" />
+<img src="https://img.shields.io/badge/Penetration_Testing-Intermediate-00ff41?style=for-the-badge&logo=kalilinux&logoColor=black" />
+<img src="https://img.shields.io/badge/Focus-Cybersecurity-00ff41?style=for-the-badge&logo=hackthebox&logoColor=black" />
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-Developer-00ff41?style=for-the-badge&logo=python&logoColor=black](https://img.shields.io/badge/Python-Developer-00ff41?style=for-the-badge\&logo=python\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Penetration_Testing-Intermediate-00ff41?style=for-the-badge&logo=kalilinux&logoColor=black](https://img.shields.io/badge/Penetration_Testing-Intermediate-00ff41?style=for-the-badge\&logo=kalilinux\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Cybersecurity-Ethical_Hacking-00ff41?style=for-the-badge](https://img.shields.io/badge/Cybersecurity-Ethical_Hacking-00ff41?style=for-the-badge)" /> \</p>
+</div>
 
 ---
 
-### `> ABOUT ME`
+## `01 // WHOAMI`
 
-I'm a Python developer with an intermediate level in penetration testing and a strong interest in cybersecurity.
+```python
+class Developer:
+    def __init__(self):
+        self.username = "x001th"
+        self.role = "Python Developer"
+        self.level = "Intermediate"
+        self.interests = [
+            "Cybersecurity",
+            "Ethical Hacking",
+            "Python Development",
+            "Web Security"
+        ]
 
-I enjoy exploring how systems work, identifying security weaknesses, and building tools that help improve security.
+    def mission(self):
+        return "Learn. Build. Secure. Repeat."
+```
 
-- 🐍 Python development and scripting.
+## `02 // ABOUT ME`
+
+- 🐍 Python developer passionate about building useful tools.
 - 🔐 Intermediate-level penetration testing.
-- 🌐 Web application security testing.
-- 🛡️ Vulnerability discovery and analysis.
-- 💻 Building cybersecurity-related projects.
-- 🎯 Always learning and improving my technical skills.
+- 🛡️ Interested in identifying and understanding security vulnerabilities.
+- 🌐 Exploring web application security.
+- 💻 Building projects and improving my technical skills.
 
-### `> SKILLS & INTERESTS`
+## `03 // TECH STACK`
 
-- **Programming:** Python, automation, scripting.
-- **Cybersecurity:** Ethical hacking, penetration testing, vulnerability assessment.
-- **Web Security:** Web application security testing.
-- **Systems:** Linux fundamentals and networking concepts.
+<div align="center">
 
-### `> TECH STACK`
+<img src="https://skillicons.dev/icons?i=python,linux,bash,git,github,vscode&theme=dark" />
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,linux,bash,git,github,vscode](https://skillicons.dev/icons?i=python,linux,bash,git,github,vscode)" /> \</p>
+</div>
 
-### `> MY PROJECTS`
+## `04 // FEATURED PROJECTS`
 
-🔐 [**Python Login System**](https://github.com/x001th/python-login-system)
+<table>
+<tr>
+<td width="50%">
 
-A Python-based command-line authentication system.
+### 🔐 Python Login System
 
-🛡️ [**WebGuard Advanced**](https://github.com/x001th/webguard-advanced)
+A command-line authentication system built with Python.
+
+[**Explore Repository →**](https://github.com/x001th/python-login-system)
+
+</td>
+<td width="50%">
+
+### 🛡️ WebGuard Advanced
 
 A cybersecurity-focused project.
 
-### `> CURRENT MISSION`
+[**Explore Repository →**](https://github.com/x001th/webguard-advanced)
+
+</td>
+</tr>
+</table>
+
+## `05 // GITHUB STATS`
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=x001th&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0d1117" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=x001th&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0d1117" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=x001th&theme=dark&hide_border=true&background=0D1117&ring=00FF41&fire=00FF41&currStreakLabel=00FF41" />
+
+</div>
+
+## `06 // CURRENT MISSION`
 
 ```python
 while True:
     learn()
-    build_tools()
-    test_security()
+    build()
+    explore()
+    secure()
     improve()
 ```
 
-### `> ETHICAL PRINCIPLES`
+## `07 // ETHICAL PRINCIPLES`
 
-I believe in responsible disclosure and conducting security testing only on systems I own or have explicit permission to test.
+> Security knowledge comes with responsibility.
 
-### `> CONNECT`
-
-🐙 GitHub: [@x001th](https://github.com/x001th)
+I believe in ethical hacking, responsible disclosure, and testing only systems I own or have explicit permission to assess.
 
 ---
 
-\<p align="center">
-&#x20; \<i>"Think like an attacker. Build like a developer. Defend like a professional."\</i>
-\</p>
+<div align="center">
+
+### `> CONNECT WITH ME`
+
+<a href="https://github.com/x001th">
+<img src="https://img.shields.io/badge/GitHub-x001th-00ff41?style=for-the-badge&logo=github&logoColor=black" />
+</a>
+
+<br/><br/>
+
+**`THINK • CODE • TEST • SECURE`**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=00ff41&height=100&section=footer" />
+
+</div>
